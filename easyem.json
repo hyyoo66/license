@@ -1,0 +1,18 @@
+{
+ "format": 1,
+ "published_at": "2026-11-28T22:05:15Z",
+ "licenses": [
+  {
+   "id": "d28b01572b61f3e02834ad71326b093a03a9dd066eabfab5eaa0bfd849ba96ee",
+   "expires_at": "2026-12-29T22:05:07Z",
+   "status": "active",
+   "super": true,
+   "pc": [
+    "731738e563c9c24d237f5400"
+   ],
+   "cn": "7603cb40931c3a979f47a5132e71a2f176c79a80022db49ec7f2c1845f85e704ad566f4b"
+  }
+ ],
+ "product": "easyem",
+ "signature": "reF1zo64QeKDd9auuNCfAgn0GWZzgOmIYtwUV3NQzrk7Lk/S/tqHznXPor31aZPt0XoNIamqpr3XyCgsOx8JAQ=="
+}

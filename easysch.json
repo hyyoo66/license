@@ -1,0 +1,18 @@
+{
+ "format": 1,
+ "published_at": "2026-11-28T22:05:15Z",
+ "licenses": [
+  {
+   "id": "d28b01572b61f3e02834ad71326b093a03a9dd066eabfab5eaa0bfd849ba96ee",
+   "expires_at": "2026-12-29T22:05:07Z",
+   "status": "active",
+   "super": true,
+   "pc": [
+    "731738e563c9c24d237f5400"
+   ],
+   "cn": "0988a018524b63e93660138426663d8754e7032b8480f64046671c9155b26e5db8a8af2c"
+  }
+ ],
+ "product": "easysch",
+ "signature": "YX4uHJ9UG7lKj/xsTujyZ4tytRRGnGWGAcx4bkqL1WwWFZRUXz64EGbc+bvvh5LoFa3mDdze9t3f04rs8DzZBw=="
+}

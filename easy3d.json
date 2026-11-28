@@ -1,0 +1,18 @@
+{
+ "format": 1,
+ "published_at": "2026-11-28T22:05:15Z",
+ "licenses": [
+  {
+   "id": "d28b01572b61f3e02834ad71326b093a03a9dd066eabfab5eaa0bfd849ba96ee",
+   "expires_at": "2026-12-29T22:05:07Z",
+   "status": "active",
+   "super": true,
+   "pc": [
+    "731738e563c9c24d237f5400"
+   ],
+   "cn": "a322aedcace6c57ae3e6b5e9e394001607fd2b535f875825e8112018ad14b114437f7af2"
+  }
+ ],
+ "product": "easy3d",
+ "signature": "z5HCLwaOjvgoSajak0D8gRUSoW0BzE+HMhRErtT9uDs8KNF0SP1KhDP5Q9ZffJx1dO60yrgoXYet0hmcJJtuBA=="
+}
