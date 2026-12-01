@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published_at": "2026-12-01T01:42:29Z",
+ "published_at": "2026-12-01T02:26:07Z",
  "licenses": [
   {
    "id": "d28b01572b61f3e02834ad71326b093a03a9dd066eabfab5eaa0bfd849ba96ee",
@@ -10,9 +10,9 @@
    "pc": [
     "731738e563c9c24d237f5400"
    ],
-   "cn": "8b6a7f5390d26caa4ed88ae855018bc5bdb3c5983e426b6e1ce88f4ad1dea2aaa06b6661"
+   "cn": "82db834021b24bb4030cdcff192f8403069cd311003c4ca53e4b0554fd33c89ca3dc1d9f"
   }
  ],
  "product": "easyem",
- "signature": "sOrJ7oCLPUPOcgpM/rlJoXe9Wa66uoP8Zopj4/MDeTPkUSD+6na/PWbb/Tsz5wV8F82YuzWWDFJBvjxnOGwOBw=="
+ "signature": "Vdb8AMSK+LnfzAkYMI3Y20m9sOYxxerG9zepKoJua9+SzFUud/QH3FUVu+WiCmeV6YWSTpt7zZGOJ0FAULEuBA=="
 }
