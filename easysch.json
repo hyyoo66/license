@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published_at": "2026-12-01T05:16:42Z",
+ "published_at": "2026-12-01T05:21:42Z",
  "licenses": [
   {
    "id": "b13fd36ae9f2320e3ed26cf9ec7f4cb80a529204095289dac002f2b45c68b4ad",
@@ -10,7 +10,7 @@
    "pc": [
     "f71664aee831427bc66d13d2"
    ],
-   "cn": "d180389c5bae971b1862473de8612962417eff90931ed695012b39f5f5651709d49235c7"
+   "cn": "073d470a301c53354695b02df69b98c99234cf5e24a8b988d2a0c26548a7fb1d79de8fbe"
   },
   {
    "id": "a88a951e1fbc8532b5126aa3022ee1c8c25f1972c6939b12214729ffba4f428e",
@@ -24,7 +24,7 @@
     "d2a53305846662bf6f2a0060",
     "81de40b284f756fabe1d34c0"
    ],
-   "cn": "c58896efb31ab5fd6f519dffcc99f86dfcbff655aac99409d2ae67e4663cbdde34f92cac"
+   "cn": "ffdaae41d75dc0caf0d007933e0c51f02d06968139948e829bcb463cd00c3e931b9f5897"
   },
   {
    "id": "e44ca8299715a4856833370d277ba8796493835a023561f871efd1448c64a899",
@@ -33,7 +33,7 @@
    "pc": [
     "742120a7830f8724d73e5d68"
    ],
-   "cn": "5447a0f1061fe2ab0e3c02ff01e0b42ad714431e03b8beef00dfd6477f5cb2a872324f28"
+   "cn": "a3986a38959146e6f82476bbf5960972c1dbbbd44ae2214d62db6a81228c6e129212603e"
   },
   {
    "id": "01167509667ba8e1e13d597b097339f6f404a06fc109bcb112f33c316a6f8bf9",
@@ -42,7 +42,7 @@
    "pc": [
     "8b3307de814c82a678e8da07"
    ],
-   "cn": "dd3b390343898c9b4aa1dad878b03bc80027d6fb623d423cbf8299f9f48b5a86264a1140"
+   "cn": "adb93fe3d248152276ba6758346bd2456b12d7fe05ba92addf0bc17fe80901f415a48924"
   },
   {
    "id": "67f5cf3cd25f7c87eb68955265c6ed5fec66ae29abd3a95b456af007c1741928",
@@ -51,7 +51,7 @@
    "pc": [
     "70a6ad2eb2c66ab7294b3a39"
    ],
-   "cn": "9ea137ff5c442bcf1c345c4fd5cf14465a256eef74ed1b639a9f297aceb8b8b138c16fc9"
+   "cn": "728d2702322ac64328503f9544f0ec080ef3f60479606b0c408b0b7c728d4b6c62be11b3"
   },
   {
    "id": "29c90e80bfda5c37f0e95be21e4c28ca2d5c694b297a2e1f7fcaf34fc80bdf27",
@@ -63,7 +63,7 @@
    "site": [
     "e798e13bd13ca027300b7cc6"
    ],
-   "cn": "e3fe79d5858b345f39c2873b952724d3af40e5881f875a6cad9d42cb157cfac719ff75c5553d91aedafef88652cf242efa"
+   "cn": "c18af22a3e5de678d956082fadfed80a2a7d368a3bd1718f576f40efef21c9e0871a7d8a7b04b89f29b288955b9bea1a25"
   },
   {
    "id": "543d16a81b4521e492268c82ccfd2a382e5eadf06e3f09484530f8fbcde171ed",
@@ -75,7 +75,7 @@
    "site": [
     "0b72bc9ff68fe3a82971ce69"
    ],
-   "cn": "43c3d91f8f3130d7748652faa752573fd3d069ac61ee2b912d041c5f8e6fb63b9666ea404ecef6fcb42b165f15fedd0089"
+   "cn": "18f84cf69d7da66d3bd93529396cb5da9dbdc577f5c8a3568ce63f171c541738484c304a6495c59f6e1a683ef5981ec709"
   },
   {
    "id": "d28b01572b61f3e02834ad71326b093a03a9dd066eabfab5eaa0bfd849ba96ee",
@@ -85,7 +85,7 @@
    "pc": [
     "731738e563c9c24d237f5400"
    ],
-   "cn": "d102aec7195a9566d5e0e43025c0ab50dcb71d2a01987abc950e31ff1328c92281fbd379"
+   "cn": "43adf2b501d87deea499d346d9ca67c3809d939f0b27e4588bd1de4749d5f33e731d7ead"
   },
   {
    "id": "91fb55a30edfcd1820f7f99f2906089767006d69900c2003ae99111623584175",
@@ -94,7 +94,7 @@
    "pc": [
     "3c538983d5a0db4016bba15d"
    ],
-   "cn": "708ea69f479dc85e05b9f33df3e1dd0616d64fb547dadfa03073865fdc72c41b38cd0fa73620971d3ef924c04f"
+   "cn": "c8dcf06fe3fe71a66e40719e06b288e3bd1f4545724d803a501e0ab641ac7f82b12bbc7b1dbe9ec9fd0f2c3b5d"
   },
   {
    "id": "ca71ced05c574b633766f0de233aa3750d3acebfeb43e08405eb5bd263223ac9",
@@ -105,7 +105,7 @@
     "5f9db893214a8d59d9bb9bb6",
     "aafea8635d038b2d57393424"
    ],
-   "cn": "4535be182be1da3a4b32396aef8a7221a1f7512de86e02aaa11d2758d55d22d0a91554bcb2242c275abda5239635121a7856"
+   "cn": "3430224c8c06c8a0f425111cd2b32d534ff1bac0c0e154b88c701ec1f060108243d5b756636fcceb0a385f278935b8d6543c"
   },
   {
    "id": "0bcf4dae4f72db55548d990c7cd24ade03308f9b4af8bf04767362347e19df04",
@@ -114,11 +114,12 @@
    "pc": [
     "686c2ca842042fd92474af74",
     "6bfc18149d60b18a735c2bb4",
-    "b403e735b1aa83ae1fb6bd74"
+    "b403e735b1aa83ae1fb6bd74",
+    "249cb7aa2454014d23359593"
    ],
-   "cn": "aa7bd5b35997c0922d15432fa70f6e776a7650ac852ef47509312c7387d4c7baf4a18405b4ffbadb41c04b03fe90"
+   "cn": "520f6da4b7b38d229c3cf1ea5aad111e2bca929494be5718d756c9cd8a9e4d7fcf9562390fcd445d09afa5502ce1"
   }
  ],
  "product": "easysch",
- "signature": "w/8fl1vpdQFa8FX2/ELZNlSCmVh09EuMzfO1tApRBjOwHh1K+LTPNq6sKCzY7VkC5xLyNfP+SvlcC9kZ9bVhCQ=="
+ "signature": "NVD6JLIkijHyQ0ISJhHdtc4lstQh82kdbZf7Ptleg3o/OJgEHNCBAAXOIDvZbMATyQeQkMTlapZtawmhGNsqAg=="
 }
