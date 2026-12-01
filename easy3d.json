@@ -1,18 +1,18 @@
 {
  "format": 1,
- "published_at": "2026-11-30T09:48:09Z",
+ "published_at": "2026-12-01T01:42:29Z",
  "licenses": [
   {
    "id": "d28b01572b61f3e02834ad71326b093a03a9dd066eabfab5eaa0bfd849ba96ee",
-   "expires_at": "2026-12-29T22:05:07Z",
+   "expires_at": "2026-12-30T14:59:59Z",
    "status": "active",
    "super": true,
    "pc": [
     "731738e563c9c24d237f5400"
    ],
-   "cn": "409aa467da4724eb56ef5467a8663f9fe20e47e2a33d7319f3c7faa2f188815bef3be408"
+   "cn": "acc309ddea6ecf6351c32eb56081f52bf327b800a3160cc84ad55023204306b912bf4db8"
   }
  ],
  "product": "easy3d",
- "signature": "tYkEsF1C+5sufmQv1afW+vr9ukTLFDSCjF3F3MMdD779aKUaP3pszMg2HYlX366tC0yhuepQYeLMQoD7WrCNAQ=="
+ "signature": "pWWZ0y4Q4i21Zj7nrTR6fXjIqWrglpGYDQ0mhGQxM8vtlLCU6kr94idTB3/lW5zlBonKq3QsddV7TXJ4vB84DQ=="
 }

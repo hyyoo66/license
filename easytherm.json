@@ -1,18 +1,18 @@
 {
  "format": 1,
- "published_at": "2026-11-30T09:48:09Z",
+ "published_at": "2026-12-01T01:42:29Z",
  "licenses": [
   {
    "id": "d28b01572b61f3e02834ad71326b093a03a9dd066eabfab5eaa0bfd849ba96ee",
-   "expires_at": "2026-12-29T22:05:07Z",
+   "expires_at": "2026-12-30T14:59:59Z",
    "status": "active",
    "super": true,
    "pc": [
     "731738e563c9c24d237f5400"
    ],
-   "cn": "d6a67e69974726ec6c7ba0e94a77367c88580cf396d9caed4868f9f6f8989d5b7439d70e"
+   "cn": "fbbfa4cd0eaa3018e1e0f4b2745d7639ae1f45aa96b324651f1b4d98c02a01d3fb14bc60"
   }
  ],
  "product": "easytherm",
- "signature": "HqAAYCh4GMvAyGMfFdXOtRmXvuXEHCY0IOON2va+OF3NsBrBM4UpOshKeIvzHoPIWU/ZNSH70VitPDdYuQrWBg=="
+ "signature": "56A3CWQ+v1A4HpHz8TLXznPwlxi/Flx+86Sg8gglfE/mkrsfx7pw8iBIUXlgWV3kRbAT3QIHoXr9LOJFnvf5Aw=="
 }

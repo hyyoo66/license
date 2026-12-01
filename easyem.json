@@ -1,18 +1,18 @@
 {
  "format": 1,
- "published_at": "2026-11-30T09:48:09Z",
+ "published_at": "2026-12-01T01:42:29Z",
  "licenses": [
   {
    "id": "d28b01572b61f3e02834ad71326b093a03a9dd066eabfab5eaa0bfd849ba96ee",
-   "expires_at": "2026-12-29T22:05:07Z",
+   "expires_at": "2026-12-30T14:59:59Z",
    "status": "active",
    "super": true,
    "pc": [
     "731738e563c9c24d237f5400"
    ],
-   "cn": "8d573617041c8761e06bf214bc75236b5b5f81ebda3048edc2bf2144559cae3cea307b61"
+   "cn": "8b6a7f5390d26caa4ed88ae855018bc5bdb3c5983e426b6e1ce88f4ad1dea2aaa06b6661"
   }
  ],
  "product": "easyem",
- "signature": "08HSbA1REVNEKBz3hzzbSQKSbonyknowSAzgHncyr0MPlIp0rtiqxiVbg34Ld/GLFDoiRFQ2MYXtOt5hvmhPBA=="
+ "signature": "sOrJ7oCLPUPOcgpM/rlJoXe9Wa66uoP8Zopj4/MDeTPkUSD+6na/PWbb/Tsz5wV8F82YuzWWDFJBvjxnOGwOBw=="
 }

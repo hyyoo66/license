@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published_at": "2026-11-30T09:48:09Z",
+ "published_at": "2026-12-01T01:42:29Z",
  "licenses": [
   {
    "id": "b13fd36ae9f2320e3ed26cf9ec7f4cb80a529204095289dac002f2b45c68b4ad",
@@ -10,7 +10,7 @@
    "pc": [
     "f71664aee831427bc66d13d2"
    ],
-   "cn": "b70e438bf016db0377650817c3731d8a181690cfc947a52425c0c65253559c2eb4f8e4d8"
+   "cn": "3d94c34b9e74d2f42dd62633a40d80525d9dbf8cfabaa93b2a480039ef38c0a3ff7963dd"
   },
   {
    "id": "a88a951e1fbc8532b5126aa3022ee1c8c25f1972c6939b12214729ffba4f428e",
@@ -24,7 +24,7 @@
     "d2a53305846662bf6f2a0060",
     "81de40b284f756fabe1d34c0"
    ],
-   "cn": "6c388321b39d11ebadd75eaae8a24241bc67d0638921b0c6e7e7285b2e866eb78ff33a47"
+   "cn": "0ad5bfa2a7be0dadb6c87d52ca1eee84f8b367021bfc6b89377dafb24f14d9767e897e59"
   },
   {
    "id": "e44ca8299715a4856833370d277ba8796493835a023561f871efd1448c64a899",
@@ -33,7 +33,7 @@
    "pc": [
     "742120a7830f8724d73e5d68"
    ],
-   "cn": "520b713abe3c2a8a520238aded0bb6180c8adfe0093dcbf858839df0fe7faa122c7d5f5a"
+   "cn": "fcc3f247209ee5c0a1a91059afbd3ba39000404c005ffb4e0c30631a1da219766b2c6569"
   },
   {
    "id": "01167509667ba8e1e13d597b097339f6f404a06fc109bcb112f33c316a6f8bf9",
@@ -42,7 +42,7 @@
    "pc": [
     "8b3307de814c82a678e8da07"
    ],
-   "cn": "fc2242e76fde42415d84c04b7d3ce997501bb286528f7f47e56280a0ffceef21bbb78c83"
+   "cn": "becaf2dca6b7bd209e7f1cad0a2f76efb6c32a769693af57035fecc109b7adf6dbbaf059"
   },
   {
    "id": "67f5cf3cd25f7c87eb68955265c6ed5fec66ae29abd3a95b456af007c1741928",
@@ -51,7 +51,7 @@
    "pc": [
     "70a6ad2eb2c66ab7294b3a39"
    ],
-   "cn": "f9c64431bf5eeb1b5b2c4a23f64dda2e4e48927eed3f9e7edb4fef17423e0219cd8ee3e4"
+   "cn": "89dbe4819f92daa35aa7c42124145fbf67a4e6c111be9801b78c1603c9de79e04c1c2cdf"
   },
   {
    "id": "29c90e80bfda5c37f0e95be21e4c28ca2d5c694b297a2e1f7fcaf34fc80bdf27",
@@ -63,7 +63,7 @@
    "site": [
     "e798e13bd13ca027300b7cc6"
    ],
-   "cn": "7df48c19e364cb793bfb20ed604708ab7ad1588c02a20790f3a54a224e9c9794880ab7ca98ae2037fe61c4897825d2d32a"
+   "cn": "48b414b0134f6b9df22ad5619b9ba852f12f6e1cfb4fcf7ff10afeea6163dfda297edad6cc976a896fb9ca193412983f1f"
   },
   {
    "id": "543d16a81b4521e492268c82ccfd2a382e5eadf06e3f09484530f8fbcde171ed",
@@ -75,26 +75,26 @@
    "site": [
     "0b72bc9ff68fe3a82971ce69"
    ],
-   "cn": "d090e2247246d515e4faab3f714f90d596b706b6d8c82432aae239dfb752e35a1460a08de8a4cbdc3f3474beaaf575e799"
+   "cn": "7f0328397b7bf63e9fc155a138ada34dbd2455fecc227f8216fb3eb9ba9efef53d30ebd1b3bd2737bba3fe490796c8a0c3"
   },
   {
    "id": "d28b01572b61f3e02834ad71326b093a03a9dd066eabfab5eaa0bfd849ba96ee",
-   "expires_at": "2026-12-29T22:05:07Z",
+   "expires_at": "2026-12-30T14:59:59Z",
    "status": "active",
    "super": true,
    "pc": [
     "731738e563c9c24d237f5400"
    ],
-   "cn": "ffe24c469283cc77c4ff72403194f2e74fdd11f3c8dc56bafafac3d0cad393848c8c995c"
+   "cn": "753433d12bf4083d6ba3b84f2399e7642b8e4070dd2d42f9d9b5ad721b773197bad23f5d"
   },
   {
    "id": "91fb55a30edfcd1820f7f99f2906089767006d69900c2003ae99111623584175",
-   "expires_at": "2026-12-20T01:37:18Z",
+   "expires_at": "2026-12-20T14:59:59Z",
    "status": "active",
    "pc": [
     "3c538983d5a0db4016bba15d"
    ],
-   "cn": "13982da0b25fa7ba2f757b15fec8f67aebcbb682504e8cdd62b0027296f2e30dba7446e04793033c5eaec70e7f"
+   "cn": "964374489692f0a9e1e95d2e7c9dd360649410ea0bc080a8777580a7588f90c9b4a4fab99bec02f8582666eb0c"
   },
   {
    "id": "ca71ced05c574b633766f0de233aa3750d3acebfeb43e08405eb5bd263223ac9",
@@ -105,9 +105,9 @@
     "5f9db893214a8d59d9bb9bb6",
     "aafea8635d038b2d57393424"
    ],
-   "cn": "e61bec95c9e0281f9ff668d9317aaf365e511f8ee0f221f94e0774be72eed2408cf7c16f55633f955ee31db2fe0a727cb373"
+   "cn": "fb555ca980b4f6aff5677cdb3f634e720a2346c487851d7ed034889c63515b1d994376b2564789c4cc1438e24a57827fc4db"
   }
  ],
  "product": "easypt",
- "signature": "PrSaW7NVwTznFA+e9StfKsv4PkCeQZTOdXFV6Owg7lGljd0zeJUVm74o7uB2gNMPTFz/cV2prOzidLZuCYzdCQ=="
+ "signature": "yUBhY0t9S7SQ/VHzTk7qf/RVDv8kdIX+UKQf+SbvEp/HmaenA/7Qun8s3V7JKe1EBtKQcVIVZNXtuetH0WLbAg=="
 }
