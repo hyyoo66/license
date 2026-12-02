@@ -1,0 +1,163 @@
+{
+ "format": 1,
+ "published_at": "2026-12-02T11:12:08Z",
+ "licenses": [
+  {
+   "id": "b13fd36ae9f2320e3ed26cf9ec7f4cb80a529204095289dac002f2b45c68b4ad",
+   "expires_at": "2026-11-29T20:43:34Z",
+   "status": "active",
+   "super": true,
+   "pc": [
+    "f71664aee831427bc66d13d2"
+   ],
+   "wk": [
+    "65c11bfdebaafe46297760df2ee8b57bf4c1ea1c68e3bdb218894aa33f58d13f0c388d61f8421e8e2e48ff10ea15a7f52b7cdc6ab062bab3376e5c56"
+   ],
+   "cn": "4bd154ebfa93924f77c989314170baa71c937033f5f1667d9df558b0ddca06e65927c7d1"
+  },
+  {
+   "id": "a88a951e1fbc8532b5126aa3022ee1c8c25f1972c6939b12214729ffba4f428e",
+   "expires_at": "2026-11-20T15:00:00Z",
+   "status": "active",
+   "pc": [
+    "27090408ab4d8373918d879f"
+   ],
+   "site": [
+    "629c572e493f430a42755704",
+    "d2a53305846662bf6f2a0060",
+    "81de40b284f756fabe1d34c0"
+   ],
+   "wk": [
+    "6935720df3e215c1d2b60946a2ff2fd7a0f7b78ceaa749fc02a944a56e4f6203785a9eb12838214c5ea6c613c9bdf69ec2301ba36c4497f0865d9303"
+   ],
+   "cn": "94572587b2b289ee29601f8c0698ea642c81a60c8fdb62777c4133b56b116ba55964b837"
+  },
+  {
+   "id": "e44ca8299715a4856833370d277ba8796493835a023561f871efd1448c64a899",
+   "expires_at": "2026-11-21T23:29:07Z",
+   "status": "active",
+   "pc": [
+    "742120a7830f8724d73e5d68"
+   ],
+   "wk": [
+    "19e4fc4692a984f125b8d4fc6b5d7852617d64b2701b19c9ccc1181ebc8c33dee21f1411e6e3ee4da79974331a240cb1a2291c7d8a17a1de98696ef7"
+   ],
+   "cn": "0e2674bc814a21c588fd2076a59097ca0cd9a169c97757b06fe1510d1524a1e6e9ab0662"
+  },
+  {
+   "id": "01167509667ba8e1e13d597b097339f6f404a06fc109bcb112f33c316a6f8bf9",
+   "expires_at": "2026-11-26T20:02:13Z",
+   "status": "active",
+   "pc": [
+    "8b3307de814c82a678e8da07"
+   ],
+   "wk": [
+    "bbc95af35b5290ba24efa24a824df0e5832396295cfa849599f3622f74cd3b637dba3ef4cb44e6bcf019ee71b248af17558516eacc18569c2b58e3b6"
+   ],
+   "cn": "fcdb3317040f9d0b5e3e0222160a81eae767f548931826f74c6c885235d72a04ccbb7d62"
+  },
+  {
+   "id": "67f5cf3cd25f7c87eb68955265c6ed5fec66ae29abd3a95b456af007c1741928",
+   "expires_at": "2026-11-30T14:59:00Z",
+   "status": "active",
+   "pc": [
+    "70a6ad2eb2c66ab7294b3a39"
+   ],
+   "wk": [
+    "502f9d7e9f6bbe1100a9da97234d2492b9923354b6d726427395404d23ab13ff566a7dd5c60a3f749da04bf475b87840d7d7be8582d0e956b9c5abdf"
+   ],
+   "cn": "e3726b27f28a76f1f8b0468e02051db44e3b570dadf44dbaa258dabd4f5f581edc83d1f0"
+  },
+  {
+   "id": "29c90e80bfda5c37f0e95be21e4c28ca2d5c694b297a2e1f7fcaf34fc80bdf27",
+   "expires_at": "2026-11-24T10:13:58Z",
+   "status": "active",
+   "pc": [
+    "286ae5bf914ada21e1a34999"
+   ],
+   "site": [
+    "e798e13bd13ca027300b7cc6"
+   ],
+   "wk": [
+    "2f6404b5d9a2296e3195f25905ce7e89d4a0b0b28aa660dc512501415fd49b6d3f6d2e306438efec1a2ed619c73baff1525ea8e87128c9bb8acfa3c3"
+   ],
+   "cn": "99bcd7053fd050e828657e64b6a3e35afa8df00c3ecc1ec23aa9dca8902562000b0263817a2fbecf6cf5dbb8cb68dd20fd"
+  },
+  {
+   "id": "543d16a81b4521e492268c82ccfd2a382e5eadf06e3f09484530f8fbcde171ed",
+   "expires_at": "2026-11-22T11:18:22Z",
+   "status": "active",
+   "pc": [
+    "1f5cda536ae4cd042f13fb71"
+   ],
+   "site": [
+    "0b72bc9ff68fe3a82971ce69"
+   ],
+   "wk": [
+    "89e085ca8b5968401d963d2561e4dbb21f8c316c597d2adf7db6d62bcd2417f691852d9d8f121e3f3d913a65f1c6d489f607c572a52976bb141aaa6b"
+   ],
+   "cn": "f669fa31c3a3b28e607f051b187058e25bf632ed1d4ded4dab1cc6da70c6779378e901584dccb583d71db2c3d535fee786"
+  },
+  {
+   "id": "d28b01572b61f3e02834ad71326b093a03a9dd066eabfab5eaa0bfd849ba96ee",
+   "expires_at": "2026-12-30T14:59:59Z",
+   "status": "active",
+   "super": true,
+   "pc": [
+    "731738e563c9c24d237f5400"
+   ],
+   "wk": [
+    "3b6e6ee7b2e510c0935192ac4b70fc87164de891d496c04c299f040544b720ae9223319ecc961069b962319f55edb2b2737b16fec1694488098e21d1"
+   ],
+   "cn": "fbfd505c193468f771d023f60682fd335b743122cb148783dab936e0b268e6178401fb5a"
+  },
+  {
+   "id": "91fb55a30edfcd1820f7f99f2906089767006d69900c2003ae99111623584175",
+   "expires_at": "2026-12-20T14:59:59Z",
+   "status": "active",
+   "pc": [
+    "3c538983d5a0db4016bba15d"
+   ],
+   "wk": [
+    "e8a023499ae5195cb05cc0dd281adf4257cb467fea92dfecd1d426982d70b8d55d306ed5171dc70d3147c6fc478fa8a5295a3410557d1c1c5f957857"
+   ],
+   "cn": "a725e006fa746b1ef32a07d4edcd5a09b785cc57fe8a8914e4243c79d154f5305c6b27f08214e2338fd8fabf54"
+  },
+  {
+   "id": "ca71ced05c574b633766f0de233aa3750d3acebfeb43e08405eb5bd263223ac9",
+   "expires_at": "2026-12-20T07:35:55Z",
+   "status": "revoked",
+   "revoked_at": "2026-11-30T09:48:08Z",
+   "site": [
+    "5f9db893214a8d59d9bb9bb6",
+    "aafea8635d038b2d57393424"
+   ],
+   "wk": [
+    "7a39bfcc9a52198d4c932fd2586aae521b003da60c17c1695b0a6324aa5019d1a0f12ae6ce74da394bc8bf54194bf2a74b8f1ee55955c1685a2c1258"
+   ],
+   "cn": "f0a1347dcfd95bc6a56e62899cb8609f6d795b828b0af70c7547e37ef286b498f1e68a9227a73594568e1720f0183e9df756"
+  },
+  {
+   "id": "0bcf4dae4f72db55548d990c7cd24ade03308f9b4af8bf04767362347e19df04",
+   "expires_at": "2027-01-10T02:25:59Z",
+   "status": "active",
+   "pc": [
+    "686c2ca842042fd92474af74",
+    "6bfc18149d60b18a735c2bb4",
+    "b403e735b1aa83ae1fb6bd74",
+    "fd32ebc9af03987a6fe21104",
+    "249cb7aa2454014d23359593"
+   ],
+   "wk": [
+    "69914682dd059d9883abb40ba91c2fc72bb8fba62fba7caeb41db12790d3f8c8038f6d1ed01cdcb3d5a75c7f6c37b2e90ba9445661e6db02b8fc696e",
+    "978aa364685e93f49cda1a9e0d4aca929b12ea4006043b135819698d0d8a6abc8e772a90018561a67ea14b4fc08601349df119df7be9bd2633dbefcd",
+    "e5e0890254a4e681dfd9c415f07d140c21f87d214b09d906174e1d72b124b8fa915bb3b9a355ed1a1f62da784673d22985841526213b60eb74540f3b",
+    "b049f88ed450353a680db83eec79ce5a0b5451998e3b135e50d9acf29d94bc9db2c42bd2149a9ddb69bd25f5b19f435a58454e85a7b3253f42fbe8e1",
+    "2c46c9063d145ef069eb8b77c15fac48c87d3a492cb863fa7268a0c3a0ac2aea79482a9925c821dc3ba46c96b6b784b019bc9fb724c8ff0eb82acd52"
+   ],
+   "cn": "28967beebe2ef6de554f2694fc6c4bbf727fb05df5ad724993eee6cbf964865cf5c541fdbd195640e4b23dbeb928"
+  }
+ ],
+ "product": "ezsim",
+ "signature": "4E+K3UhXzu6+sxiI7/gNPiG5ucnYdLQvHiJCIW6tfrJpJ+rd3I0tBvc1KMCNf/2WApG7RuxJvwtDyH108GzrAA=="
+}
