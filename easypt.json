@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published_at": "2026-12-23T07:26:15Z",
+ "published_at": "2026-12-23T07:34:15Z",
  "licenses": [
   {
    "id": "b13fd36ae9f2320e3ed26cf9ec7f4cb80a529204095289dac002f2b45c68b4ad",
@@ -10,7 +10,7 @@
    "pc": [
     "f71664aee831427bc66d13d2"
    ],
-   "cn": "bc8ed03c2d5b83f6a70d8c3114e411d7584254bf0f6593fee936c36bba6a38e88b2edb78"
+   "cn": "0abab7ed1c445c7b1a407f2a39a2a12b7269257f83c278a643f88da81f4e61347c8addf8"
   },
   {
    "id": "a88a951e1fbc8532b5126aa3022ee1c8c25f1972c6939b12214729ffba4f428e",
@@ -24,7 +24,7 @@
     "d2a53305846662bf6f2a0060",
     "81de40b284f756fabe1d34c0"
    ],
-   "cn": "527b2edb1badb26d24ae32dfaace87182448acfe31782364897ca97e151e69a336469f55"
+   "cn": "028c9f5202b12a424b2be1ec87495c26fe8b062c552f8afe81cf1bc7199845c681878129"
   },
   {
    "id": "e44ca8299715a4856833370d277ba8796493835a023561f871efd1448c64a899",
@@ -33,7 +33,7 @@
    "pc": [
     "742120a7830f8724d73e5d68"
    ],
-   "cn": "9b1c849975aa45942240188062e42713ca5750c8ec864dd8bd0b7cdd31c41120a6731df3"
+   "cn": "629deae9ff7e40b6eba27cef7520fd16e19d77391295d72baa68bb20797fc95a932fa4df"
   },
   {
    "id": "01167509667ba8e1e13d597b097339f6f404a06fc109bcb112f33c316a6f8bf9",
@@ -42,7 +42,7 @@
    "pc": [
     "8b3307de814c82a678e8da07"
    ],
-   "cn": "db2500d8e6d2c84c962fbeb1ea1c09b9714be6f3fa804425448b3319469725a8d12454ab"
+   "cn": "b5619ae362546d408bdb999439692ad26c8a972c3a76345e7febd8de9d406f9eb480511d"
   },
   {
    "id": "67f5cf3cd25f7c87eb68955265c6ed5fec66ae29abd3a95b456af007c1741928",
@@ -51,7 +51,7 @@
    "pc": [
     "70a6ad2eb2c66ab7294b3a39"
    ],
-   "cn": "21604f6c05831c8d9f640ae91a559c62696b4f97a6802fae52f47d12c631e6f98690537a"
+   "cn": "0ef39483ba44b7c0a3d73f7ef54c54117cae7ff9ef7fa8179807205e916fcabe8157faf3"
   },
   {
    "id": "29c90e80bfda5c37f0e95be21e4c28ca2d5c694b297a2e1f7fcaf34fc80bdf27",
@@ -63,7 +63,7 @@
    "site": [
     "e798e13bd13ca027300b7cc6"
    ],
-   "cn": "034bb70d8a6edec5c7916fad824b73518fdbfb2e21435bdbc5d83bbd7494dcb75678ca28ea9b29fb2a965a2df989b8baec"
+   "cn": "52b6c3ebfafe2ddccfd2285f36eeda759e40fcc594252f09c9cfc22fb48b2d2e8d341437e279594215a6300ba8eb2cc740"
   },
   {
    "id": "543d16a81b4521e492268c82ccfd2a382e5eadf06e3f09484530f8fbcde171ed",
@@ -75,17 +75,17 @@
    "site": [
     "0b72bc9ff68fe3a82971ce69"
    ],
-   "cn": "212c434e9843ecc88a9cf991aa5895bd166b3bb4bf5c64050a414ccd17da05adf47ce671c93c6cca38d6a92f85263419fc"
+   "cn": "98f241e8908cfbe5aec525a86efc57a062adb9c9bd7ebc95c0baafa3ee4be5f5b93d7f91f424e13846f749c548e278a5fb"
   },
   {
    "id": "d28b01572b61f3e02834ad71326b093a03a9dd066eabfab5eaa0bfd849ba96ee",
-   "expires_at": "2026-12-30T14:59:59Z",
+   "expires_at": "2027-02-01T07:34:15Z",
    "status": "active",
    "super": true,
    "pc": [
     "731738e563c9c24d237f5400"
    ],
-   "cn": "f24190ffb26e8f23306185048066ed269c674b4bf5595092b3a45e6abeca5b258f2083ce"
+   "cn": "fdd8d65982b8f1844675b61c3815c016b232c7c78c7b1e89eda0756dff6468021f7b8df6"
   },
   {
    "id": "91fb55a30edfcd1820f7f99f2906089767006d69900c2003ae99111623584175",
@@ -94,7 +94,7 @@
    "pc": [
     "3c538983d5a0db4016bba15d"
    ],
-   "cn": "940c1a10af781168e5e0e7a87e1cbd93be336a505d9ec0c4fe86d8d2cc9896d17f1d40778cb720008a69e0135b"
+   "cn": "e3a0988fbfb44379384d1f71d17c2a4572fae3a91e40a6c5a65b588df53cbf8496c516c01207462a8e504b52b5"
   },
   {
    "id": "ca71ced05c574b633766f0de233aa3750d3acebfeb43e08405eb5bd263223ac9",
@@ -105,11 +105,11 @@
     "5f9db893214a8d59d9bb9bb6",
     "aafea8635d038b2d57393424"
    ],
-   "cn": "8d7fc8c8f816ece3ff72d1bd548c3f03d6d1fb87669224dda3ec19d52aec9f3eb0c057957840fc8d9d1f7ab63c998a2cbaba"
+   "cn": "eb948c486fc6cdc06e0890485923793f96f4f71f7baae40141ea0791de1dee714ce989cfd80824ef12f350681903b984096e"
   },
   {
    "id": "0bcf4dae4f72db55548d990c7cd24ade03308f9b4af8bf04767362347e19df04",
-   "expires_at": "2027-01-10T02:25:59Z",
+   "expires_at": "2027-02-01T07:34:15Z",
    "status": "active",
    "pc": [
     "686c2ca842042fd92474af74",
@@ -118,18 +118,18 @@
     "fd32ebc9af03987a6fe21104",
     "249cb7aa2454014d23359593"
    ],
-   "cn": "7b546ccdf1939fd35bb108d97dfe704bfc612295a346f29f37e5b9a71a0d9c5b9efadf0983d027d93e8ac9c03f6e"
+   "cn": "7294f65fa1c9c0b8287d9709298f17507210aa6ee4e969f6e32beed06001f037acdd9028c063baf71ce7eb024382"
   },
   {
    "id": "04e11dff0d9f06b3c74d1c478a3f876ede8706412cdf3b2d62ebb78b12b590ed",
-   "expires_at": "2027-02-01T07:25:55Z",
+   "expires_at": "2027-02-01T07:34:15Z",
    "status": "active",
    "pc": [
     "fdf52a9d708c662fbb2d4042"
    ],
-   "cn": "7561227ae1130d39e07dac521b042243c92d890a77d6ecbe63604df541ae70ac5bf24eca48da78006e7e88890261e2cb61"
+   "cn": "e880fc153eb7a0ac1fff09339a3047b2da56dbe9261cff39f09e856fd61ae3fb1a7a10cbd9cdf69a1fbc72a214d3d63585"
   }
  ],
  "product": "easypt",
- "signature": "EPd3MY20uSzS3b/EzVmI3HmJBUY+4m8APHxJSDV0uuuOx5GwwRG5+w/z30wNBNHA+a8z55WX0M6AvVd4jUXICg=="
+ "signature": "FtlaaTfZ4KM638i/Uly6lPvonM+gTSvCieUeaqBcung1306J+0XupxzRpo2UwKiSFpzgiM16yB9+salQ8K8wCw=="
 }
