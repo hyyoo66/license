@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published_at": "2026-12-02T11:12:08Z",
+ "published_at": "2026-12-23T05:11:44Z",
  "licenses": [
   {
    "id": "b13fd36ae9f2320e3ed26cf9ec7f4cb80a529204095289dac002f2b45c68b4ad",
@@ -10,7 +10,7 @@
    "pc": [
     "f71664aee831427bc66d13d2"
    ],
-   "cn": "1de1d5da66debde44d529895678d6103855f2b7293fdd4ce69a748a777f1ec3c3119501a"
+   "cn": "2183758ce0e2d0febce66e437f453934192fe7f08c040480bc5403f1effae3b8012150a0"
   },
   {
    "id": "a88a951e1fbc8532b5126aa3022ee1c8c25f1972c6939b12214729ffba4f428e",
@@ -24,7 +24,7 @@
     "d2a53305846662bf6f2a0060",
     "81de40b284f756fabe1d34c0"
    ],
-   "cn": "b96d5d732dd1625dba85ae4a64d9dbd2fe56eeed36c2ee3a5aac9103afa4cbc015688ebe"
+   "cn": "84538e08a179c32e71c83f7dc062cb8d3a67ab4e266d1a0350235da86b29b684589dc7a2"
   },
   {
    "id": "e44ca8299715a4856833370d277ba8796493835a023561f871efd1448c64a899",
@@ -33,7 +33,7 @@
    "pc": [
     "742120a7830f8724d73e5d68"
    ],
-   "cn": "0c800d8bf2dab3bf10242a81e67042b4db3db4303521f07e7b38f604de1a0593da900f45"
+   "cn": "0d8607c4b73cf63ac8dca1dfc5e144ea188ccf38be7e1ee6cf94bc9b75d6564bff8a5627"
   },
   {
    "id": "01167509667ba8e1e13d597b097339f6f404a06fc109bcb112f33c316a6f8bf9",
@@ -42,7 +42,7 @@
    "pc": [
     "8b3307de814c82a678e8da07"
    ],
-   "cn": "9de41df75801a6038aed3a36714bc9ff177a139a3a846c1549e64de49887019bbdccdb2f"
+   "cn": "ac3ffcbe5c4d8a1f97b34b780a71ee659ab41396535bcddc7592a31e63710acee5e0e7b1"
   },
   {
    "id": "67f5cf3cd25f7c87eb68955265c6ed5fec66ae29abd3a95b456af007c1741928",
@@ -51,7 +51,7 @@
    "pc": [
     "70a6ad2eb2c66ab7294b3a39"
    ],
-   "cn": "e7978c7f40b45d6299bc8d15996ccf4141541c45a116934113563bb1345a645125e5c651"
+   "cn": "4480c2f1eb890f2422d03adf4a14f38ad0ebdbb7d92fa52a0e34f4393e62d0c9ba65ccee"
   },
   {
    "id": "29c90e80bfda5c37f0e95be21e4c28ca2d5c694b297a2e1f7fcaf34fc80bdf27",
@@ -63,7 +63,7 @@
    "site": [
     "e798e13bd13ca027300b7cc6"
    ],
-   "cn": "4e4f3db5055e68142e2572493c080a0241c5a1204f9639d59f23107ed878849e9ce8429be6b4cf4adf23b4e5c2ade524a0"
+   "cn": "a212ab0b3f0c557fb4ea904e770b545a2553aba09b6130f460c2ec402a52cabc8b6180e0b2519aaf39e5ef17a9f47c9a51"
   },
   {
    "id": "543d16a81b4521e492268c82ccfd2a382e5eadf06e3f09484530f8fbcde171ed",
@@ -75,7 +75,7 @@
    "site": [
     "0b72bc9ff68fe3a82971ce69"
    ],
-   "cn": "5a8f61b441749030225bc15c443da9d2c70647139b6c27783bd5499189b0d84787b05a4fb2b43e967fcdeaee760cb440dc"
+   "cn": "f67000402dbc10b1df6a1557551ad11a82e5621f0d81c9dacabb20ad2eff55ab44f0cd8bcce37e95494b4b9e5bfbbabd59"
   },
   {
    "id": "d28b01572b61f3e02834ad71326b093a03a9dd066eabfab5eaa0bfd849ba96ee",
@@ -85,7 +85,7 @@
    "pc": [
     "731738e563c9c24d237f5400"
    ],
-   "cn": "a0285eabf7066149f745211868994883a3f468dad518276dfbce69e7c0f14173fe997b1f"
+   "cn": "3ed95d307302c67be7a012ea818a66a55eefa282208d66e40386bea90fe0b7406b99afa0"
   },
   {
    "id": "91fb55a30edfcd1820f7f99f2906089767006d69900c2003ae99111623584175",
@@ -94,7 +94,7 @@
    "pc": [
     "3c538983d5a0db4016bba15d"
    ],
-   "cn": "ecb85ae6476412855f2863efc32ffba6f1596b571592c21204e737c2cb2fc415e0d0b439ff63829c32976675df"
+   "cn": "a24cc860fff75da8f41f0bbb8db9887b6cf132d3c919f09742b49d6c150df2097f616d1ad4e58932cf6c3cd333"
   },
   {
    "id": "ca71ced05c574b633766f0de233aa3750d3acebfeb43e08405eb5bd263223ac9",
@@ -105,7 +105,7 @@
     "5f9db893214a8d59d9bb9bb6",
     "aafea8635d038b2d57393424"
    ],
-   "cn": "159cdd82359e9580c34a847a839c275a56b38bd9114b7830cd4e67eb627437bd441d0c4dc120ff9b2ca44c2170bb45e63446"
+   "cn": "f586478048df27a70ae0d668faf0a43be8481a9d058169c69c4380e74c57deb39ea563daf3604a68636a7529498c28a61f52"
   },
   {
    "id": "0bcf4dae4f72db55548d990c7cd24ade03308f9b4af8bf04767362347e19df04",
@@ -118,9 +118,9 @@
     "fd32ebc9af03987a6fe21104",
     "249cb7aa2454014d23359593"
    ],
-   "cn": "781bf2d4b5bc27cb6189c38621190ecd101fbd59a80b288fc73c125a185e258518f091723d843e34eeb9cc843798"
+   "cn": "6b2b98d358ea670744d9c40ffc4583e290936e2882ad5a3b97f2f44ac20d43bb7862c93d676fa9afb91f585ae5b0"
   }
  ],
  "product": "easymd",
- "signature": "wdDu2/kB1+SSqVjsWyC+6ZT3/AhbKZS5CQfwjLc+rqFRab5KGmkSvtEwMzMtagUuyJfR/AtQqvHENHKs27xhDA=="
+ "signature": "doiBVZ4wJNXzH3BQeWJOnHCsfQmztglAn+AyOwx9Cz9xuMFJR6AHkNjkb6gjsohJeb+Eoanq2iMGOfPfAVFJDA=="
 }
