@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published_at": "2026-12-23T07:34:15Z",
+ "published_at": "2026-12-23T07:35:12Z",
  "licenses": [
   {
    "id": "b13fd36ae9f2320e3ed26cf9ec7f4cb80a529204095289dac002f2b45c68b4ad",
@@ -10,7 +10,7 @@
    "pc": [
     "f71664aee831427bc66d13d2"
    ],
-   "cn": "e7e294b81f464e210c9fb664728e9c7d315c57d60e3e27aadf44aa8e94c8c30d57fd992f"
+   "cn": "68438ca03a3c942c6ac9f749b5c71d53768843219ab18d0ed5c7b87bbc7631ac52ef13e3"
   },
   {
    "id": "a88a951e1fbc8532b5126aa3022ee1c8c25f1972c6939b12214729ffba4f428e",
@@ -24,7 +24,7 @@
     "d2a53305846662bf6f2a0060",
     "81de40b284f756fabe1d34c0"
    ],
-   "cn": "1ed1b9fb3b8dc64c20b02e4aa6cc6e5059fd9703d335c23d627020b11f93794d36764ae8"
+   "cn": "834b79b7e2735322db556cf0acd3e96adde36dcebad4c76919cd2289d806734649c9e4fd"
   },
   {
    "id": "e44ca8299715a4856833370d277ba8796493835a023561f871efd1448c64a899",
@@ -33,7 +33,7 @@
    "pc": [
     "742120a7830f8724d73e5d68"
    ],
-   "cn": "43cd101f297cca879e2a8551027d9aaa86aa85e5461dd7d325efd1093afd4f18201a2029"
+   "cn": "4584dbf36d59bfb3010bc38b9b7ccba4985ad3984e91d50c8b3a762551657930e95a185c"
   },
   {
    "id": "01167509667ba8e1e13d597b097339f6f404a06fc109bcb112f33c316a6f8bf9",
@@ -42,7 +42,7 @@
    "pc": [
     "8b3307de814c82a678e8da07"
    ],
-   "cn": "f3c8a8408e2047de425cd63c8007a3f4dbbc79d195e19361e559efb80e3d1e780b8910af"
+   "cn": "f9909bdad7bd5d2f8c892b6cb67adf2f91db629e5906afebfcdc2b81c63566976e90c8ca"
   },
   {
    "id": "67f5cf3cd25f7c87eb68955265c6ed5fec66ae29abd3a95b456af007c1741928",
@@ -51,7 +51,7 @@
    "pc": [
     "70a6ad2eb2c66ab7294b3a39"
    ],
-   "cn": "6e1a2cfd720e170bd1df4c6bbf33f3e19348ed263f58fbfac3b8aeeec49f5687cf27123b"
+   "cn": "9377ab94d2fb4fe7b9383e409b2e2abe24a1e67eee969278f67ca4af3f2ce513371d15cc"
   },
   {
    "id": "29c90e80bfda5c37f0e95be21e4c28ca2d5c694b297a2e1f7fcaf34fc80bdf27",
@@ -63,7 +63,7 @@
    "site": [
     "e798e13bd13ca027300b7cc6"
    ],
-   "cn": "595eda8f5c96017559a472975c11fe9220783fa2901cce3a2714de7c99d4efd5be596075cd719611d465145fea2d68e4b5"
+   "cn": "684f52fafa8fca781325c41c927a9815a837bcbfed8e8cc4eb51900b776567a613ee2a7c4b059b925699c029278a43fa1c"
   },
   {
    "id": "543d16a81b4521e492268c82ccfd2a382e5eadf06e3f09484530f8fbcde171ed",
@@ -75,7 +75,7 @@
    "site": [
     "0b72bc9ff68fe3a82971ce69"
    ],
-   "cn": "dfcbc5eb563b34ba8dc72889ebecdeb7e1f6fcb92638800dc020fb6a3df48bf5521d299ace45dfe7c91a8373512b7a4e33"
+   "cn": "7cf61e20c0ee2acee2a44285b1084cc67d6d7fc738022ecb452be8a06e62030222481d5fb866c8b642ca0be2f51926efef"
   },
   {
    "id": "d28b01572b61f3e02834ad71326b093a03a9dd066eabfab5eaa0bfd849ba96ee",
@@ -85,7 +85,7 @@
    "pc": [
     "731738e563c9c24d237f5400"
    ],
-   "cn": "05401b61d516d7f9f5edd07cfb73f59b87c3fb44ba5413b05d776688c4effc144a79a111"
+   "cn": "b7661539acc13078b979abbb49caf5ebf3c254e74eb2440efca5dcc4fe3844259e9a684c"
   },
   {
    "id": "91fb55a30edfcd1820f7f99f2906089767006d69900c2003ae99111623584175",
@@ -94,7 +94,7 @@
    "pc": [
     "3c538983d5a0db4016bba15d"
    ],
-   "cn": "adeb94bc829b38207b68f57655d2d0db0121d98a9a2ad297dcc1d3b2e37a1b49bdd9f9bf054d4022c1b109f0d8"
+   "cn": "c83c1db88f2af04add90ba54e008787ea1cfca04a0f172429447642e2475c9a251284a4a4ca8ebe8bc78e4d745"
   },
   {
    "id": "ca71ced05c574b633766f0de233aa3750d3acebfeb43e08405eb5bd263223ac9",
@@ -105,7 +105,7 @@
     "5f9db893214a8d59d9bb9bb6",
     "aafea8635d038b2d57393424"
    ],
-   "cn": "39894cce0516e47132e04f4f9351adcc197a7022a9dd01a1e54c0826baa9ca886e3048179eff41243b5ef7337189216de900"
+   "cn": "faf5bee301322af10263fa4d13aa938d0f593157e04e342fa7d6e0b60aad85196d560281ed0719b62132be3993bdc5f0b4ec"
   },
   {
    "id": "0bcf4dae4f72db55548d990c7cd24ade03308f9b4af8bf04767362347e19df04",
@@ -118,18 +118,19 @@
     "fd32ebc9af03987a6fe21104",
     "249cb7aa2454014d23359593"
    ],
-   "cn": "b4c95620bdb8244ffc8006621ac5076b61b74da67f541b7455a112f79c94693236ad2358aa77e97949f5e440eb2b"
+   "cn": "6baff841448bd0b4622dcf4f280a959a2bb09f96ec1e61b368157513c33bc8dee81b92f253a119b8c3c68b2d23c3"
   },
   {
    "id": "04e11dff0d9f06b3c74d1c478a3f876ede8706412cdf3b2d62ebb78b12b590ed",
    "expires_at": "2027-02-01T07:34:15Z",
-   "status": "active",
+   "status": "revoked",
+   "revoked_at": "2026-12-23T07:35:12Z",
    "pc": [
     "fdf52a9d708c662fbb2d4042"
    ],
-   "cn": "02822c6d38a2ab699326ea406fbca755bce33acbf60a4ed512b8067c49a3ac07b7db2a483def4515026880514be3cde1ab"
+   "cn": "c1c125e5eb594e45405bfac8d2f4c1279fa12a61c157c70acda5b5598b1d1aa98dbf9c765737456376f1f9d00514aa11a3"
   }
  ],
  "product": "easypcb",
- "signature": "EyYpGFcpu3dGrShLkOrc50oGRSvuGWkU9mLkURlSDsFjIzvBqxJIznJ6DGP8cfOqIZYSKWAaxMqoJwrKOG46AA=="
+ "signature": "3NY5ID53L1IGnZSycKoWDaezXsGzENu64e8rO/MyJagF4Tbiu7eiog8+kG7JNd+cMl6HK/ycWcCy1cw71qHWDQ=="
 }

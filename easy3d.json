@@ -1,6 +1,6 @@
 {
  "format": 1,
- "published_at": "2026-12-23T07:34:15Z",
+ "published_at": "2026-12-23T07:35:12Z",
  "licenses": [
   {
    "id": "d28b01572b61f3e02834ad71326b093a03a9dd066eabfab5eaa0bfd849ba96ee",
@@ -10,9 +10,9 @@
    "pc": [
     "731738e563c9c24d237f5400"
    ],
-   "cn": "b23399363c805116f0acec8f3ff33cc0a0b0a3378cf6dcaae734fa7be149b041b96ddc1f"
+   "cn": "aa719e5ba26b9ac7c412e2fb3e8b50630ce412d74512845b4dc03524c82ed9e48ca4faaa"
   }
  ],
  "product": "easy3d",
- "signature": "WTB8dD+BflRU9CRpLmNf/WVZ5+2VyXbfsiBdUAbiwcIZGKS6AJHQiR3jCNPpkbfQiHwLuPEveFym5fm/stDFAg=="
+ "signature": "j981d+Pk6ma7UtX7JC1K3jcrF2Z6no30GT61T0FQts0XQzcFfDcgvFC9C5HKJhQYf/jv2IRJGSh2nKQhvTbUCQ=="
 }
